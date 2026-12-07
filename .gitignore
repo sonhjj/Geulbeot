@@ -1,0 +1,13 @@
+/.local-ai
+xcuserdata/
+
+/backend/data/
+.env
+.env.*
+*.pem
+*.p12
+.DS_Store
+/sources/
+/humanizer-main/
+/unslop-main/
+/ui-ux-pro-max-skill-main/
